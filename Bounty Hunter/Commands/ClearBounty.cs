@@ -8,7 +8,7 @@ namespace Bounty_Hunter.Commands
     public class ClearBounty : ICommand
     {
         public string Command => "Clearbounty";
-        public string[] Aliases => new[] {"clearbountys"};
+        public string[] Aliases => new[] {"CB"};
         public string Description => "Clear Bounty";
 
         public bool Execute(ArraySegment<string> arguments, ICommandSender sender, out string response)
